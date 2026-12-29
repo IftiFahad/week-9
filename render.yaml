@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ysse-main-portal-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /notices
+    envVars:
+      - key: NODE_VERSION
+        value: 22

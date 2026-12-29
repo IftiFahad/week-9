@@ -1,0 +1,166 @@
+{
+    "events": [
+        {
+            "category": "Community Engagement",
+            "date": "2027-01-10",
+            "description": "Sample upcoming meetup for student innovators to share community project ideas and find collaborators.",
+            "fullContent": "A sample upcoming session where participants present early-stage community ideas, receive peer feedback, and connect with mentors working in social innovation.",
+            "id": 1,
+            "status": "Upcoming",
+            "time": "4:00 PM \u2013 6:00 PM",
+            "title": "Community Innovation Meetup",
+            "venue": "YSSE Office, Mirpur 10, Dhaka"
+        },
+        {
+            "category": "Training & Workshop",
+            "date": "2027-01-24",
+            "description": "Sample upcoming bootcamp covering leadership practice, project planning, and mentorship circles.",
+            "fullContent": "A sample upcoming bootcamp with practical sessions on communication, teamwork, project planning, and one-to-one mentorship guidance for young changemakers.",
+            "id": 2,
+            "status": "Upcoming",
+            "time": "10:00 AM \u2013 1:00 PM",
+            "title": "Skills & Mentorship Bootcamp",
+            "venue": "Online Webinar"
+        },
+        {
+            "category": "Entrepreneurship",
+            "date": "2027-02-07",
+            "description": "Sample upcoming practice session for teams preparing social venture pitches and impact stories.",
+            "fullContent": "Teams practise presenting their social venture problem, solution, and impact model, then receive structured feedback on clarity, feasibility, and storytelling.",
+            "id": 3,
+            "status": "Upcoming",
+            "time": "3:00 PM \u2013 5:30 PM",
+            "title": "Social Entrepreneurship Pitch Practice",
+            "venue": "Dhaka & Live Stream"
+        },
+        {
+            "category": "Policy & Leadership",
+            "date": "2026-12-12",
+            "description": "Interactive roundtable bringing youth leaders, educators, and social entrepreneurs together to explore policy pathways for youth employment.",
+            "fullContent": "Youth leaders, educators, and social entrepreneurs discussed policy pathways for youth employment, skills development, and inclusive entrepreneurship.",
+            "id": 4,
+            "status": "Past",
+            "time": "3:00 PM \u2013 6:00 PM",
+            "title": "Youth Policy Dialogue & Leadership Roundtable",
+            "venue": "Dhaka & Live Stream"
+        },
+        {
+            "category": "Entrepreneurship",
+            "date": "2026-12-19",
+            "description": "Student teams present social venture concepts addressing community education, clean livelihoods, and local artisan market access.",
+            "fullContent": "Student teams presented social venture concepts addressing community education, clean livelihoods, and local artisan market access to mentors and ecosystem partners.",
+            "id": 5,
+            "status": "Past",
+            "time": "10:00 AM \u2013 4:00 PM",
+            "title": "Social Entrepreneurship Ideathon & Pitch Day",
+            "venue": "KIB Complex, Dhaka"
+        },
+        {
+            "category": "Career Development",
+            "date": "2026-12-26",
+            "description": "Live orientation explaining internship tracks, mentorship structure, and application guidelines for upcoming global cohorts.",
+            "fullContent": "A live orientation explaining internship tracks, mentorship structure, application guidelines, and expectations for upcoming global cohorts.",
+            "id": 6,
+            "status": "Past",
+            "time": "7:30 PM \u2013 8:45 PM",
+            "title": "YSSE Virtual Internship Information Session",
+            "venue": "Online Webinar"
+        },
+        {
+            "category": "Training & Workshop",
+            "date": "2026-11-28",
+            "description": "Practical training on ethical leadership, stakeholder mapping, and social enterprise project management.",
+            "fullContent": "Participants explored team facilitation, stakeholder mapping, and project management tools for social enterprise initiatives.",
+            "id": 7,
+            "status": "Past",
+            "time": "11:00 AM \u2013 2:00 PM",
+            "title": "Leadership & Project Management Workshop",
+            "venue": "YSSE Academy, Dhaka"
+        },
+        {
+            "category": "Community Engagement",
+            "date": "2026-11-15",
+            "description": "Orientation for campus representatives on chapter coordination, outreach planning, and event reporting.",
+            "fullContent": "Campus representatives received guidance on chapter coordination, outreach planning, community drives, and event reporting for the new term.",
+            "id": 8,
+            "status": "Past",
+            "time": "5:00 PM \u2013 6:30 PM",
+            "title": "Youth Ambassador Orientation Session",
+            "venue": "Online Webinar"
+        }
+    ],
+    "notices": [
+        {
+            "category": "Internship Notice",
+            "date": "2026-11-24",
+            "description": "Applications are invited for the 4.5-month remote Virtual Internship Program offering mentorship in marketing, research, and project coordination.",
+            "fullContent": "The YSSE Virtual Internship Program serves as a global talent laboratory where university students and young professionals gain practical experience across YSSE wings. Interns receive guided mentorship, collaborate with peers worldwide, and contribute to real social entrepreneurship initiatives over a 4.5-month cycle.",
+            "id": 1,
+            "status": "Active",
+            "title": "YSSE Virtual Internship Program \u2014 Upcoming Cohort Open"
+        },
+        {
+            "category": "General Announcement",
+            "date": "2026-11-20",
+            "description": "Campus representatives across partner institutions will join the upcoming orientation to plan local youth awareness and community drives.",
+            "fullContent": "YSSE Youth Ambassadors connect student communities with social entrepreneurship opportunities, campus workshops, and collaborative campaigns. The orientation covers chapter coordination, outreach planning, and event reporting guidelines for the new term.",
+            "id": 2,
+            "status": "Active",
+            "title": "Youth Ambassador Campus Network Orientation"
+        },
+        {
+            "category": "Event Announcement",
+            "date": "2026-11-15",
+            "description": "Join student leaders, mentors, and social entrepreneurs for interactive panel discussions and community impact roundtables.",
+            "fullContent": "Hosted by YSSE, this dialogue brings together youth changemakers, industry mentors, and ecosystem partners to discuss youth employment, women entrepreneurship, and sustainable community ventures across Bangladesh and beyond.",
+            "id": 3,
+            "status": "Active",
+            "title": "Youth Dialogue & Social Innovation Showcase"
+        },
+        {
+            "category": "Training & Workshop",
+            "date": "2026-11-10",
+            "description": "Four-part practical training series focused on ethical leadership, project planning, and venture-building fundamentals.",
+            "fullContent": "Organized under YSSE Academy, this interactive workshop series bridges classroom concepts and real-world execution. Participants explore team facilitation, stakeholder mapping, and social enterprise project management with experienced facilitators.",
+            "id": 4,
+            "status": "Active",
+            "title": "YSSE Academy: Leadership & Project Management Workshop"
+        },
+        {
+            "category": "Recruitment Notice",
+            "date": "2026-11-05",
+            "description": "Open call for passionate youth ready to collaborate in teamwork, leadership practice, and community development initiatives.",
+            "fullContent": "YSSE General Members commit to a structured 6-month online journey working alongside cross-functional teams. Members develop leadership capacity, organize community programs, and build lasting networks across more than 36 countries.",
+            "id": 5,
+            "status": "Active",
+            "title": "General Member Recruitment \u2014 6-Month Online Cohort"
+        },
+        {
+            "category": "General Announcement",
+            "date": "2026-10-28",
+            "description": "Community update highlighting ongoing meal distribution, educational aid, and grassroots healthcare outreach under Charity Hub.",
+            "fullContent": "Through YSSE Charity Hub, volunteers coordinate street food distribution via Ekmutho Ahar, educational support for underprivileged and madrasa students, and seasonal relief drives dedicated to marginalized families and orphaned children.",
+            "id": 6,
+            "status": "Active",
+            "title": "Charity Hub: Ekmutho Ahar & Community Support Drive"
+        },
+        {
+            "category": "General Announcement",
+            "date": "2026-12-28",
+            "description": "The Web Development & CMS Wing is upgrading the YSSE Main Portal with dynamic notice and event sections powered by a mock REST API.",
+            "fullContent": "As part of the portal upgrade, notice and event content is now served through API endpoints and rendered dynamically in React. This makes future content updates easier and prepares the portal for a real backend integration.",
+            "id": 7,
+            "status": "Active",
+            "title": "IT Department: Web Development & CMS Wing Update"
+        },
+        {
+            "category": "Event Announcement",
+            "date": "2026-12-20",
+            "description": "YSSE Shop continues connecting marginalized artisans and youth-led ventures with fair-wage market opportunities.",
+            "fullContent": "Through YSSE Shop, local producers and emerging social entrepreneurs receive product presentation support, market linkage, and mentorship so sustainable products can reach wider national and global audiences.",
+            "id": 8,
+            "status": "Active",
+            "title": "YSSE Shop: Social Commerce & Artisan Market Linkage"
+        }
+    ]
+}
